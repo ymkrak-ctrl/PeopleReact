@@ -1,0 +1,34 @@
+{
+   "action": {
+      "default_icon": {
+         "128": "images/icon128.png",
+         "16": "images/icon16.png",
+         "32": "images/icon32.png",
+         "48": "images/icon48.png"
+      },
+      "default_popup": "browser_action/browser_action.html"
+   },
+   "author": "Techloq",
+   "background": {
+      "service_worker": "bg/main-script.js",
+      "type": "module"
+   },
+   "content_security_policy": {
+      "object-src": "self",
+      "script-src": "self, unsafe-eval"
+   },
+   "description": "",
+   "host_permissions": [ "\u003Call_urls>" ],
+   "icons": {
+      "128": "images/icon128.png",
+      "16": "images/icon16.png",
+      "32": "images/icon32.png",
+      "48": "images/icon48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAg3ekWsCBbUwyz+YzdQthuIM/I2CkmMX57SWSkfXlDfXrUweC74TEJqespbm4adui2cAJ8eZhUyLUah1t9Nnvhd1IXMtCYoqBgqTWdG8EwCWie8maN7KDO+KlpAq4tZRvsOkvLUwMMbBu03oKaMdeR7Zd3Bu1VJaANefaxK3f3h2m+7U5613A3I9QT5fDnGI84bNLXn+iYvrjDPNjaJvWTmIyVdMHpbhHD3Yr44wEJXSxZ/D4CbEY3I0G8OkvlK5aRF9cJyyMc9HFDscR0Ic8eplR9rMXGftdlSiL7aK77XZxpB3pCgRlj4QB8D5eKbk23FnW++U6Jl8YNsMK0hGg5QIDAQAB",
+   "manifest_version": 3,
+   "name": "Techloq",
+   "permissions": [ "browsingData", "tabs", "activeTab", "webNavigation", "contextMenus", "notifications", "webRequest" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "5.4.1.2"
+}

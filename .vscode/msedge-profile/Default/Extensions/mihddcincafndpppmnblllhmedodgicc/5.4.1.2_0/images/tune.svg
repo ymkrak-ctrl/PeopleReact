@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="18px" height="18px" viewBox="0 0 18 18" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: sketchtool 64 (101010) - https://sketch.com -->
+    <title>AF1D4B1F-BF31-4FEB-9AC6-0C2EE7EC9A9C</title>
+    <desc>Created with sketchtool.</desc>
+    <defs>
+        <path d="M0,14 L0,16 L6,16 L6,14 L0,14 Z M0,2 L0,4 L10,4 L10,2 L0,2 Z M10,18 L10,16 L18,16 L18,14 L10,14 L10,12 L8,12 L8,18 L10,18 Z M4,6 L4,8 L0,8 L0,10 L4,10 L4,12 L6,12 L6,6 L4,6 Z M18,10 L18,8 L8,8 L8,10 L18,10 Z M12,6 L14,6 L14,4 L18,4 L18,2 L14,2 L14,0 L12,0 L12,6 Z" id="path-1"></path>
+    </defs>
+    <g id="Filtering" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Techloq-extension" transform="translate(-698.000000, -251.000000)">
+            <g id="Group" transform="translate(677.000000, 107.000000)">
+                <g id="icon/tune-copy-2" transform="translate(21.000000, 144.000000)">
+                    <mask id="mask-2" fill="white">
+                        <use xlink:href="#path-1"></use>
+                    </mask>
+                    <use id="Mask" fill="#73788F" xlink:href="#path-1"></use>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

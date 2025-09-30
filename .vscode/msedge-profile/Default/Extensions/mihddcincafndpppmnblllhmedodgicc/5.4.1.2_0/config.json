@@ -1,0 +1,17 @@
+{
+  "filterPortal": "https://filter.techloq.com",
+  "filterApi": "https://filter.techloq.com/api",
+  "customerPortal": "https://www.techloq.com",
+  "reportUrl": "https://imagereporting.techloq.com/api/imageurls",
+  "actionMapping": {
+    "current": "current-settings",
+    "block": "block-site",
+    "change": "change-settings",
+    "login": "change-user"
+  },
+  "contactHelpRoute": "/help",
+  "notFilteredUrlPatterns": [
+    ".*(techloq.com).*",
+    ".*(chrome://).*"
+  ]
+}
